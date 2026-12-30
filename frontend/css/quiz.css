@@ -390,9 +390,17 @@ div[id^="question-info-"].service-error {
   text-transform: lowercase;
 }
 
+#leaderboard-submit-wrapper,
+#leaderboard-wrapper {
+  height: auto;
+  padding: 0;
+}
+
 #leaderboard-submit-wrapper {
   display: flex;
   align-items: center;
+  justify-content: center;
+  max-width: 100%;
   gap: 10px;
   margin-bottom: 15px;
   flex-wrap: wrap;
@@ -413,15 +421,23 @@ div[id^="question-info-"].service-error {
   font-family: var(--clear-font-primary), var(--clear-font-backup), Verdana, sans-serif;
 }
 
+#leaderboard-submit {
+  width: 150px;
+  height: 32px;
+  background-color: var(--primary-color);
+}
+
 #leaderboard-submit-info {
   margin: 0;
   min-height: 20px;
   width: 100%;
+  text-align: center;
   color: darkred;
   font-size: 14px;
 }
 
 #leaderboard-wrapper {
+  display: block;
   width: 100%;
   max-width: 640px;
   margin: 5px 0px 20px 0px;
@@ -445,14 +461,18 @@ div[id^="question-info-"].service-error {
 #leaderboard-table th,
 #leaderboard-table td {
   border: 1px solid black;
-  padding: 6px 8px;
+  padding: 6px 4px;
   text-align: center;
   font-size: 14px;
 }
 
 #leaderboard-table th {
-  background-color: rgb(235, 235, 235);
+  background-color: var(--primary-color);
   text-transform: lowercase;
+}
+
+#leaderboard-table td:nth-child(2) {
+  overflow-wrap: anywhere;
 }
 
 @keyframes status-opacity {
